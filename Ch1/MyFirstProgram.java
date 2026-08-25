@@ -5,9 +5,9 @@
  *                an object String. We demonstrate how to "concatenate"
  *                values through Strings.
  * Related class: String 
- *         Input: Users hight, name, and favorite animal.
+ *         Input: User's height, name, and favorite animal.
  *          args: N/A
- *        Output: Users name, hight, and favorite animal. 
+ * Output: User's name, height, and favorite animal. 
  *        Author: Christian Servin, Ph.D.
  *       Contact: dr.christian.servin@gmail.com
  *                Copyright 2021, Christian Servin, Ph.D.
@@ -35,9 +35,9 @@ public class MyFirstProgram
     // by using concatenation, we can "stick" the words and variables
     // together
     // 1. cut the String where you want to "stick" word by ""
-    // 2. "stick" the variable by puttin ++
-    // 3. put the variable between the ++ sing
-    System.out.println("Mr. "+name+" is "+height+
-		" meters tall, and he likes "+favAnimal+"!");
+    // 2. "stick" the variable by putting ++
+    // 3. put the variable between the ++ signs
+    System.out.println("Mr. " + name + " is " + height +
+		" meters tall, and he likes " + favAnimal + "!");
   }
 }
